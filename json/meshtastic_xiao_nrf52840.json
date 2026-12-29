@@ -1,9 +1,9 @@
 {
   "Configurations": [
     {
-      "Version": "2.8.4.30ff12e",
-      "URL": "https://raw.githubusercontent.com/kecajtop/firmware/main/images/meshtastic_xiao_nrf52840_2.8.4.30ff12e.uf2",
-      "OTA_URL": "https://raw.githubusercontent.com/kecajtop/firmware/main/images/meshtastic_xiao_nrf52840_2.8.4.30ff12e-ota.zip"
+      "Version": "2.8.4.2",
+      "URL": "https://raw.githubusercontent.com/kecajtop/firmware/main/images/meshtastic_xiao_nrf52840_2.8.4.2.uf2",
+      "OTA_URL": "https://raw.githubusercontent.com/kecajtop/firmware/main/images/meshtastic_xiao_nrf52840_2.8.4.2-ota.zip"
     }
   ]
 }
